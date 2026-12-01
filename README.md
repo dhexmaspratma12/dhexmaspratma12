@@ -114,7 +114,7 @@ interests: Exploring new technologies, Open Source & Problem Solving
 
 Ingin berdiskusi atau berkolaborasi proyek? Jangan ragu untuk menghubungi saya!
 
-<a href="mailto:emailanda@gmail.com">
+<a href="dhexsimbulan@gmail.com">
   <img src="https://img.shields.io/badge/KIRIM%20EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Kirim Email" />
 </a>
 <a href="https://github.com/dhexmaspratma12" target="_blank">

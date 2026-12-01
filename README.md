@@ -35,7 +35,7 @@
 ### 💻 Tentang Saya
 
 ```yaml
-name: Dhexmas Pratama
+name: Dimas Pratama
 location: Indonesia 🇮🇩
 role: Full Stack Web & Mobile Developer
 education: Informatics / Computer Science

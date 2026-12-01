@@ -91,7 +91,7 @@ interests: Exploring new technologies, Open Source & Problem Solving
 
 <div align="center">
   <a href="https://github.com/dhexmaspratma12">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=dhexmaspratma12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=dhexmaspratma12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/dhexmaspratma12">
     <img height="180em" src="https://streak-stats.demolab.com?user=dhexmaspratma12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -102,7 +102,7 @@ interests: Exploring new technologies, Open Source & Problem Solving
 
 <div align="center">
   <a href="https://github.com/dhexmaspratma12">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhexmaspratma12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dhexmaspratma12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   </a>
 </div>
 

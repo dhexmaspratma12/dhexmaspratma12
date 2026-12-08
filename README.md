@@ -18,10 +18,10 @@
   <br/><br/>
 
   <!-- Social Badges -->
-  <a href="dhexsimbulan@gmail.com">
+  <a href="mailto:dhexsimbulan@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="www.linkedin.com/in/dimas-pratama-5171b4297" target="_blank">
+  <a href="https://www.linkedin.com/in/dimas-pratama-5171b4297" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/dhexmaspratma12" target="_blank">
@@ -114,7 +114,7 @@ interests: Exploring new technologies, Open Source & Problem Solving
 
 Ingin berdiskusi atau berkolaborasi proyek? Jangan ragu untuk menghubungi saya!
 
-<a href="dhexsimbulan@gmail.com">
+<a href="mailto:dhexsimbulan@gmail.com">
   <img src="https://img.shields.io/badge/KIRIM%20EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Kirim Email" />
 </a>
 <a href="https://github.com/dhexmaspratma12" target="_blank">

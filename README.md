@@ -75,13 +75,21 @@ interests: Exploring new technologies, Open Source & Problem Solving
 
 ---
 
-### 🐍 Kontribusi Pemakan Ular
+### 🐍 Kontribusi Pemakan Ular & 🕹️ Pac-Man
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhexmaspratma12/dhexmaspratma12/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhexmaspratma12/dhexmaspratma12/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dhexmaspratma12/dhexmaspratma12/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+
+  <br/><br/>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhexmaspratma12/dhexmaspratma12/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhexmaspratma12/dhexmaspratma12/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/dhexmaspratma12/dhexmaspratma12/output/pacman-contribution-graph-dark.svg" />
   </picture>
 </div>
 
